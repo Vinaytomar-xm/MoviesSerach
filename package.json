@@ -1,0 +1,152 @@
+# 📋 Quick Reference Card
+
+## ⚡ One-Minute Setup
+
+```bash
+# 1. Extract & navigate
+unzip movie-search-app.zip
+cd movie-search-app
+
+# 2. Install everything
+npm run install-all
+
+# 3. Add API key to server/.env
+OMDB_API_KEY=your_key_here
+
+# 4. Start app
+npm run dev
+
+# 5. Open browser
+http://localhost:3000
+```
+
+---
+
+## 📁 Project Structure
+
+```
+movie-search-app/
+├── client/              React + Vite frontend (Port 3000)
+│   └── src/
+│       ├── components/  → React components
+│       ├── api/         → API calls
+│       └── App.jsx      → Main app
+│
+├── server/              Express backend (Port 5000)
+│   ├── index.js         → API server
+│   └── .env             → API key (SECRET!)
+│
+└── package.json         → Root scripts
+```
+
+---
+
+## 🎯 Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| **Frontend** | React 18 + Vite |
+| **Backend** | Node.js + Express |
+| **Styling** | CSS (Cinematic theme) |
+| **HTTP** | Axios |
+
+---
+
+## 🚀 npm Commands
+
+```bash
+npm run dev           # Start both frontend + backend
+npm run client        # Start only frontend
+npm run server        # Start only backend
+npm run install-all   # Install all dependencies
+```
+
+---
+
+## 📡 Key Files
+
+| File | Purpose |
+|------|---------|
+| `client/src/App.jsx` | Main React component |
+| `client/src/components/SearchBar.jsx` | Search UI |
+| `client/src/components/MovieGrid.jsx` | Display results |
+| `client/src/api/movies.js` | API functions |
+| `server/index.js` | Express server |
+| `server/.env` | API key (SECRET!) |
+
+---
+
+## 🔧 Common Tasks
+
+### Change Colors
+Edit `client/src/App.css`:
+```css
+:root {
+  --crimson: #c41e3a;
+  --gold: #d4af37;
+}
+```
+
+### Change Port
+**Frontend:** `client/vite.config.js` → `server.port`  
+**Backend:** `server/.env` → `PORT=5000`
+
+### Deploy
+**Frontend:** Vercel/Netlify  
+**Backend:** Heroku/Railway
+
+---
+
+## 🐛 Quick Fixes
+
+### "npm command not found"
+→ Install Node.js from nodejs.org
+
+### "Port already in use"
+→ Change port in config files
+
+### "Movies not showing"
+→ Check API key in `server/.env`
+
+### "CORS error"
+→ Already handled, check backend is running
+
+---
+
+## 📖 Documentation
+
+- **README.md** → Full documentation
+- **SETUP.md** → Step-by-step setup
+- **STRUCTURE.md** → Project explained
+
+---
+
+## 🔐 Security
+
+✅ API key in `.env` (backend)  
+✅ `.env` in `.gitignore`  
+✅ Backend proxy protects key  
+❌ Never commit `.env`
+
+---
+
+## 🎨 Features
+
+- ✅ Search movies, series, episodes
+- ✅ Filter by type & year
+- ✅ Pagination
+- ✅ Responsive design
+- ✅ Click to open IMDb
+
+---
+
+## 🌐 URLs
+
+**Frontend:** http://localhost:3000  
+**Backend:** http://localhost:5000  
+**API:** http://localhost:5000/api/movies/search  
+**Get API Key:** https://www.omdbapi.com/apikey.aspx
+
+---
+
+**Need help? Read SETUP.md for detailed instructions!**
