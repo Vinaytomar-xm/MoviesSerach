@@ -70,12 +70,6 @@ To deploy your own copy:
 
 ---
 
-## 📸 Preview
-
-Visit the live app: [https://movie-search-frontend-sigma.vercel.app/](https://movie-search-frontend-sigma.vercel.app/)
-
----
-
 ## 🙌 Contributing
 
 Pull requests are welcome! Feel free to open an issue or submit a PR.
