@@ -52,7 +52,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 - **Frontend:** React / HTML / CSS / JavaScript
 - **Deployment:** [Vercel](https://vercel.com)
-- **Movie Data:** External Movie API (e.g., TMDB)
+- **Movie Data:** External Movie API (e.g., OMDB)
 
 ---
 
